@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parquímetro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    
+    <section>
+        <div class="container">
+            <h1>Parquímetro</h1>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Valor</th>
+                        <th>Tempo</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>R$ 1,00</td>
+                        <td>30 minutos (meia hora)</td>
+                    </tr>
+                    <tr>
+                        <td>R$ 1,75</td>
+                        <td> 60 minutos (uma hora)</td>
+                    </tr>
+                    <tr>
+                        <td>R$ 3,00</td>
+                        <td>120 minutos (duas horas)</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <input type="number" id="valor" placeholder="Ex: 3,00">
+            <p class="t"></p>
+            <p class="te"></p>
+            <button onclick="tela.valorAdquirido()" class="button">CALCULAR</button>
+        </div>
+    </section>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
